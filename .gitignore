@@ -1,0 +1,4 @@
+/c925-focus
+*.dSYM/
+*.o
+.DS_Store
